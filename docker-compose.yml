@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  bot:
+    build: ./bot
+    env_file: ./bot/.env
+    restart: unless-stopped
+    depends_on:
+      - websocket
+      - mockapi
+
+  websocket:
+    build: ./websocket
+    restart: unless-stopped
+
+  mockapi:
+    build: ./mockapi
+    restart: unless-stopped
+    
+  ws_listener:
+    build: ./ws_listener
+    restart: unless-stopped
+    depends_on:
+      - websocket
+      
+  sovetnik:
+    build: ./guide
+    restart: unless-stopped
+    ports:
+      - "8019:8019"
+

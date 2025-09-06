@@ -1,0 +1,894 @@
+nohup: ignoring input
+INFO:     Started server process [3623260]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8009 (Press CTRL+C to quit)
+Подключение к базе данных по адресу sqlite:///db/data.sqlite?check_same_thread=False
+INFO:     95.26.254.80:56859 - "POST /query HTTP/1.1" 200 OK
+INFO:     95.26.254.80:56117 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.5:50510 - "POST /query HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/dist-packages/uvicorn/protocols/http/httptools_impl.py", line 409, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+  File "/usr/local/lib/python3.10/dist-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/fastapi/applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/applications.py", line 112, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/middleware/errors.py", line 187, in __call__
+    raise exc
+  File "/usr/local/lib/python3.10/dist-packages/starlette/middleware/errors.py", line 165, in __call__
+    await self.app(scope, receive, _send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/middleware/cors.py", line 85, in __call__
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/middleware/exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.10/dist-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/routing.py", line 714, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/routing.py", line 734, in app
+    await route.handle(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/routing.py", line 288, in handle
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/routing.py", line 76, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.10/dist-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/routing.py", line 73, in app
+    response = await f(request)
+  File "/usr/local/lib/python3.10/dist-packages/fastapi/routing.py", line 301, in app
+    raw_response = await run_endpoint_function(
+  File "/usr/local/lib/python3.10/dist-packages/fastapi/routing.py", line 212, in run_endpoint_function
+    return await dependant.call(**values)
+  File "/var/www/www-root/data/www/helper-bot-new/sovetnik/main.py", line 37, in query
+    return askservice.ask(queryBody.service, queryBody.text, queryBody.source, queryBody.chat_id)
+  File "/var/www/www-root/data/www/helper-bot-new/sovetnik/askservice.py", line 6, in ask
+    return self.list_of_service[service].ask(service, text, source, chat_id)
+KeyError: 'vr'
+INFO:     172.18.0.5:51738 - "POST /query HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/dist-packages/uvicorn/protocols/http/httptools_impl.py", line 409, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+  File "/usr/local/lib/python3.10/dist-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/fastapi/applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/applications.py", line 112, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/middleware/errors.py", line 187, in __call__
+    raise exc
+  File "/usr/local/lib/python3.10/dist-packages/starlette/middleware/errors.py", line 165, in __call__
+    await self.app(scope, receive, _send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/middleware/cors.py", line 85, in __call__
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/middleware/exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.10/dist-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/routing.py", line 714, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/routing.py", line 734, in app
+    await route.handle(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/routing.py", line 288, in handle
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/routing.py", line 76, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.10/dist-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/routing.py", line 73, in app
+    response = await f(request)
+  File "/usr/local/lib/python3.10/dist-packages/fastapi/routing.py", line 301, in app
+    raw_response = await run_endpoint_function(
+  File "/usr/local/lib/python3.10/dist-packages/fastapi/routing.py", line 212, in run_endpoint_function
+    return await dependant.call(**values)
+  File "/var/www/www-root/data/www/helper-bot-new/sovetnik/main.py", line 37, in query
+    return askservice.ask(queryBody.service, queryBody.text, queryBody.source, queryBody.chat_id)
+  File "/var/www/www-root/data/www/helper-bot-new/sovetnik/askservice.py", line 6, in ask
+    return self.list_of_service[service].ask(service, text, source, chat_id)
+KeyError: 'vr'
+INFO:     127.0.0.1:59264 - "GET /query HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:48804 - "GET /quer HTTP/1.1" 404 Not Found
+INFO:     172.18.0.5:42448 - "POST /query HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/dist-packages/uvicorn/protocols/http/httptools_impl.py", line 409, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+  File "/usr/local/lib/python3.10/dist-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/fastapi/applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/applications.py", line 112, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/middleware/errors.py", line 187, in __call__
+    raise exc
+  File "/usr/local/lib/python3.10/dist-packages/starlette/middleware/errors.py", line 165, in __call__
+    await self.app(scope, receive, _send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/middleware/cors.py", line 85, in __call__
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/middleware/exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.10/dist-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/routing.py", line 714, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/routing.py", line 734, in app
+    await route.handle(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/routing.py", line 288, in handle
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/routing.py", line 76, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.10/dist-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/routing.py", line 73, in app
+    response = await f(request)
+  File "/usr/local/lib/python3.10/dist-packages/fastapi/routing.py", line 301, in app
+    raw_response = await run_endpoint_function(
+  File "/usr/local/lib/python3.10/dist-packages/fastapi/routing.py", line 212, in run_endpoint_function
+    return await dependant.call(**values)
+  File "/var/www/www-root/data/www/helper-bot-new/sovetnik/main.py", line 37, in query
+    return askservice.ask(queryBody.service, queryBody.text, queryBody.source, queryBody.chat_id)
+  File "/var/www/www-root/data/www/helper-bot-new/sovetnik/askservice.py", line 6, in ask
+    return self.list_of_service[service].ask(service, text, source, chat_id)
+KeyError: 'vr'
+INFO:     172.18.0.4:58680 - "POST /query HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/dist-packages/uvicorn/protocols/http/httptools_impl.py", line 409, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+  File "/usr/local/lib/python3.10/dist-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/fastapi/applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/applications.py", line 112, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/middleware/errors.py", line 187, in __call__
+    raise exc
+  File "/usr/local/lib/python3.10/dist-packages/starlette/middleware/errors.py", line 165, in __call__
+    await self.app(scope, receive, _send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/middleware/cors.py", line 85, in __call__
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/middleware/exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.10/dist-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/routing.py", line 714, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/routing.py", line 734, in app
+    await route.handle(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/routing.py", line 288, in handle
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/routing.py", line 76, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.10/dist-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.10/dist-packages/starlette/routing.py", line 73, in app
+    response = await f(request)
+  File "/usr/local/lib/python3.10/dist-packages/fastapi/routing.py", line 301, in app
+    raw_response = await run_endpoint_function(
+  File "/usr/local/lib/python3.10/dist-packages/fastapi/routing.py", line 212, in run_endpoint_function
+    return await dependant.call(**values)
+  File "/var/www/www-root/data/www/helper-bot-new/sovetnik/main.py", line 37, in query
+    return askservice.ask(queryBody.service, queryBody.text, queryBody.source, queryBody.chat_id)
+  File "/var/www/www-root/data/www/helper-bot-new/sovetnik/askservice.py", line 6, in ask
+    return self.list_of_service[service].ask(service, text, source, chat_id)
+KeyError: 'vr'
+INFO:     172.18.0.5:46720 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.5:32830 - "POST /query HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+INFO:     172.18.0.5:52986 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.5:49260 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.5:47802 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.5:60168 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.5:44890 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.5:56350 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.5:58058 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.5:35044 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.5:36686 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.5:39236 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:34860 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:58152 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:33756 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:44786 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:60894 - "POST /query HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     159.89.12.166:48154 - "GET / HTTP/1.1" 404 Not Found
+INFO:     159.89.12.166:48164 - "GET / HTTP/1.1" 404 Not Found
+INFO:     159.89.12.166:48174 - "GET /%40vite/env HTTP/1.1" 404 Not Found
+INFO:     159.89.12.166:48186 - "GET /actuator/env HTTP/1.1" 404 Not Found
+INFO:     159.89.12.166:48188 - "GET /server HTTP/1.1" 404 Not Found
+INFO:     159.89.12.166:48196 - "GET /version HTTP/1.1" 404 Not Found
+INFO:     159.89.12.166:48200 - "GET /.vscode/sftp.json HTTP/1.1" 404 Not Found
+INFO:     159.89.12.166:48208 - "GET /about HTTP/1.1" 404 Not Found
+INFO:     159.89.12.166:48216 - "GET /debug/default/view?panel=config HTTP/1.1" 404 Not Found
+INFO:     159.89.12.166:48222 - "GET /v2/_catalog HTTP/1.1" 404 Not Found
+INFO:     159.89.12.166:48224 - "GET /ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application HTTP/1.1" 404 Not Found
+INFO:     159.89.12.166:48228 - "GET /server-status HTTP/1.1" 404 Not Found
+INFO:     159.89.12.166:48236 - "GET /_all_dbs HTTP/1.1" 404 Not Found
+INFO:     159.89.12.166:48252 - "GET /.DS_Store HTTP/1.1" 404 Not Found
+INFO:     159.89.12.166:48260 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     159.89.12.166:48276 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     159.89.12.166:48292 - "GET /s/2383e2332323e24323e28373/_/%3B/META-INF/maven/com.atlassian.jira/jira-webapp-dist/pom.properties HTTP/1.1" 404 Not Found
+INFO:     159.89.12.166:48298 - "GET /config.json HTTP/1.1" 404 Not Found
+INFO:     159.89.12.166:48306 - "GET /telescope/requests HTTP/1.1" 404 Not Found
+INFO:     159.89.12.166:48308 - "GET /info.php HTTP/1.1" 404 Not Found
+INFO:     159.89.12.166:48312 - "GET /?rest_route=/wp/v2/users/ HTTP/1.1" 404 Not Found
+INFO:     172.18.0.4:39348 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:58880 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:36894 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:46620 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:59690 - "POST /query HTTP/1.1" 200 OK
+INFO:     45.79.211.97:47867 - "GET / HTTP/1.1" 404 Not Found
+INFO:     66.228.53.78:64692 - "GET / HTTP/1.1" 404 Not Found
+INFO:     172.18.0.4:33598 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:44388 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:47834 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:50958 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:35626 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:46504 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:55048 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:32900 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:40602 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:38808 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:38360 - "POST /query HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.131.155.254:51162 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     203.55.131.4:58104 - "GET / HTTP/1.1" 404 Not Found
+INFO:     203.55.131.4:52240 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     80.82.77.139:53662 - "GET / HTTP/1.1" 404 Not Found
+INFO:     80.82.77.139:53792 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.131.155.254:43626 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.82.78.254:41628 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     147.185.133.226:58312 - "GET / HTTP/1.1" 404 Not Found
+INFO:     34.22.205.203:49896 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     172.18.0.4:37492 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:59808 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:60370 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:52648 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:51346 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:44566 - "POST /query HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     172.18.0.4:45516 - "POST /query HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.131.155.254:46270 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.82.78.254:54948 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     172.18.0.4:55486 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:54624 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:49412 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:34416 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.18.0.4:45654 - "POST /query HTTP/1.1" 200 OK
+INFO:     162.216.150.140:58844 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.131.155.254:51450 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     35.203.211.8:61206 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     66.228.53.157:25152 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     123.160.223.72:41778 - "GET / HTTP/1.1" 404 Not Found
+INFO:     162.216.150.113:60324 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.131.155.254:51072 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.82.78.254:47622 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     9.234.10.190:57700 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     165.154.162.193:48046 - "GET / HTTP/1.1" 404 Not Found
+INFO:     165.154.162.193:33430 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     165.154.162.193:33434 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     165.154.162.193:33450 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     165.154.162.193:33456 - "GET /sse HTTP/1.1" 404 Not Found
+INFO:     165.154.162.193:33460 - "GET /mcp HTTP/1.1" 404 Not Found
+INFO:     165.154.162.193:33476 - "GET /mcp-sse HTTP/1.1" 404 Not Found
+INFO:     31.14.32.6:50716 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     147.185.133.19:57522 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     91.196.152.38:41925 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.93:41321 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     162.216.150.52:61792 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.131.155.254:41050 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.82.78.254:32808 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     185.247.137.104:43353 - "GET / HTTP/1.1" 404 Not Found
+INFO:     35.203.210.64:60720 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     185.247.137.20:38693 - "GET / HTTP/1.1" 404 Not Found
+INFO:     87.236.176.34:35679 - "GET / HTTP/1.1" 404 Not Found
+INFO:     147.185.132.23:60790 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     194.164.107.5:48304 - "GET / HTTP/1.1" 404 Not Found
+INFO:     194.164.107.5:46756 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     185.247.137.72:43885 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     147.185.132.71:61660 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     45.79.8.221:41905 - "OPTIONS / HTTP/1.0" 404 Not Found
+INFO:     66.228.53.136:12160 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.131.155.254:57222 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.82.78.254:54976 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     185.247.137.175:36823 - "GET / HTTP/1.1" 404 Not Found
+INFO:     35.203.211.212:64038 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     212.192.158.177:36544 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.131.155.254:39052 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.82.78.254:44112 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     212.192.158.177:37302 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     185.247.137.144:53361 - "GET / HTTP/1.1" 404 Not Found
+INFO:     162.216.150.14:59602 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     91.196.152.218:41827 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.106:45351 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     87.236.176.156:35827 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     91.196.152.116:40641 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.99:58077 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.231.89.3:51633 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     35.203.210.231:58518 - "GET / HTTP/1.1" 404 Not Found
+INFO:     185.218.84.47:40108 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     87.236.176.251:48081 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     87.236.176.129:48111 - "GET / HTTP/1.1" 404 Not Found
+INFO:     87.236.176.192:34067 - "GET / HTTP/1.1" 404 Not Found
+INFO:     35.203.210.197:61340 - "GET / HTTP/1.1" 404 Not Found
+INFO:     185.218.84.47:48178 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     111.7.96.160:36156 - "GET / HTTP/1.1" 404 Not Found
+INFO:     162.216.149.6:64552 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     165.154.10.165:48868 - "GET / HTTP/1.1" 404 Not Found
+INFO:     165.154.10.165:48880 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     165.154.10.165:48890 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     165.154.10.165:48904 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     165.154.10.165:48908 - "GET /sse HTTP/1.1" 404 Not Found
+INFO:     165.154.10.165:48922 - "GET /mcp HTTP/1.1" 404 Not Found
+INFO:     165.154.10.165:48934 - "GET /mcp-sse HTTP/1.1" 404 Not Found
+INFO:     162.216.150.197:63082 - "GET / HTTP/1.1" 404 Not Found
+INFO:     44.220.188.221:38816 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     212.192.158.176:52908 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.131.155.253:44354 - "GET / HTTP/1.1" 404 Not Found
+INFO:     185.247.137.109:45375 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     212.192.158.176:53686 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     85.142.100.4:56329 - "GET / HTTP/1.1" 404 Not Found
+INFO:     85.142.100.4:50420 - "GET / HTTP/1.1" 404 Not Found
+INFO:     85.142.100.4:50430 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     35.203.210.141:57546 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.82.78.254:58610 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     34.55.102.107:37868 - "GET / HTTP/1.1" 404 Not Found
+INFO:     87.236.176.143:51845 - "GET / HTTP/1.1" 404 Not Found
+INFO:     185.218.84.47:35998 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.79.181.223:52860 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     91.196.152.216:52199 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.29:55841 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.209:32881 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     147.185.133.213:58556 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.131.155.253:46380 - "GET / HTTP/1.1" 404 Not Found
+INFO:     185.247.137.122:57015 - "GET / HTTP/1.1" 404 Not Found
+INFO:     87.236.176.6:49737 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.82.78.254:57154 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     87.236.176.231:50737 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     185.218.84.47:57836 - "GET / HTTP/1.1" 404 Not Found
+INFO:     162.216.150.136:64570 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     152.32.138.230:34880 - "GET / HTTP/1.1" 404 Not Found
+INFO:     152.32.138.230:37532 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     152.32.138.230:37544 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     152.32.138.230:37548 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     152.32.138.230:37556 - "GET /sse HTTP/1.1" 404 Not Found
+INFO:     152.32.138.230:37570 - "GET /mcp HTTP/1.1" 404 Not Found
+INFO:     152.32.138.230:37586 - "GET /mcp-sse HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     87.236.176.21:57927 - "GET / HTTP/1.1" 404 Not Found
+INFO:     147.185.133.159:60556 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.131.155.253:57858 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.82.78.254:51932 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     162.216.149.57:58188 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     185.247.137.251:51353 - "GET / HTTP/1.1" 404 Not Found
+INFO:     87.236.176.37:38165 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     91.196.152.228:54087 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.228:53249 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.225:52953 - "GET / HTTP/1.1" 404 Not Found
+INFO:     147.185.133.81:62730 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.78:47487 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.74:60571 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.231:34213 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.153:37301 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.87:46309 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.85:40929 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.40:39601 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.69:40423 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.65:46651 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.41:47687 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.81:45239 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.58:33695 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.231:52299 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.228:39037 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.131.155.253:48800 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.147:57425 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.161:59633 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.55:58595 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.76:59861 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.82.78.254:56406 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.157:48071 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.224:39543 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.228:38539 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.231:33359 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.230:37669 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.227:53033 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.61:52981 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.57:41967 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.83:46217 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.59:43847 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.86:46355 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.57:43187 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.80:49641 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.84:54065 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.71:33515 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.68:41681 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.59:47559 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.56:55749 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.156:45389 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.228:36597 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.40:60793 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.46:36969 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.57:59845 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.56:42139 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.86:39041 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.87:43543 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.79:44837 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.53:56353 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.85:53849 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.81:41291 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.49:39571 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.77:56051 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.59:44277 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.59:36663 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.61:35567 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.86:52605 - "GET / HTTP/1.1" 404 Not Found
+INFO:     185.247.137.12:56041 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.230:41441 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.231:44219 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.46:52351 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.42:40387 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.167:39479 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     87.236.176.118:58731 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     147.185.133.93:60738 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     185.165.191.27:47726 - "GET / HTTP/1.1" 404 Not Found
+INFO:     185.165.191.27:47734 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     87.236.176.75:36885 - "GET / HTTP/1.1" 404 Not Found
+INFO:     35.203.211.192:60870 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.131.155.253:39028 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     66.228.62.150:39899 - "GET / HTTP/1.1" 404 Not Found
+INFO:     172.105.128.13:43166 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     162.216.149.62:61556 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     212.192.158.176:54432 - "GET / HTTP/1.1" 404 Not Found
+INFO:     34.38.154.242:57564 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     203.55.131.4:45296 - "GET / HTTP/1.1" 404 Not Found
+INFO:     203.55.131.4:59894 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     34.55.102.107:51784 - "GET / HTTP/1.1" 404 Not Found
+INFO:     162.216.149.196:61690 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.131.155.253:48876 - "GET / HTTP/1.1" 404 Not Found
+INFO:     87.236.176.60:34509 - "GET / HTTP/1.1" 404 Not Found
+INFO:     185.247.137.199:33153 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.82.78.254:48054 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     45.82.78.254:45064 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     87.236.176.90:55367 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     147.185.132.89:64810 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     91.196.152.13:38807 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     91.196.152.179:43497 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.231.89.86:39363 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     185.247.137.48:44119 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     212.192.158.176:55714 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     91.196.152.177:34265 - "GET / HTTP/1.1" 404 Not Found
+INFO:     35.203.211.165:57658 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.231.89.106:37325 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.2:42009 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     185.247.137.25:47691 - "GET / HTTP/1.1" 404 Not Found
+INFO:     212.192.158.175:49501 - "GET / HTTP/1.1" 404 Not Found
+INFO:     212.192.158.175:47360 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     203.55.131.3:58016 - "GET / HTTP/1.1" 404 Not Found
+INFO:     203.55.131.3:42932 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     185.226.196.23:41079 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     185.247.137.122:33765 - "GET / HTTP/1.1" 404 Not Found
+INFO:     147.185.133.104:60926 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     154.197.56.126:58628 - "GET / HTTP/1.1" 404 Not Found
+INFO:     154.197.56.126:48724 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     154.197.56.126:48740 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     154.197.56.126:48748 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     212.192.158.176:58314 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     86.54.31.38:35614 - "GET / HTTP/1.1" 404 Not Found
+INFO:     86.54.31.38:35788 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     35.203.211.222:63308 - "GET / HTTP/1.1" 404 Not Found
+INFO:     44.220.185.221:58078 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.131.155.253:40944 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.82.78.254:36588 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     185.247.137.238:59287 - "GET / HTTP/1.1" 404 Not Found
+INFO:     35.203.210.58:63074 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     35.203.210.207:62756 - "GET / HTTP/1.1" 404 Not Found
+INFO:     172.236.228.38:15740 - "GET / HTTP/1.1" 404 Not Found
+INFO:     34.38.6.152:39720 - "GET / HTTP/1.1" 404 Not Found
+INFO:     147.185.132.232:61556 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     147.185.133.109:57764 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     87.236.176.94:38681 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     162.216.149.245:57822 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     20.65.194.112:55472 - "GET / HTTP/1.1" 404 Not Found
+INFO:     147.185.132.113:61716 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     162.216.149.237:62580 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     35.203.210.18:62244 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     172.236.228.208:2738 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     104.152.52.118:36227 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     93.174.95.106:48738 - "GET / HTTP/1.1" 404 Not Found
+INFO:     93.174.95.106:49072 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     162.216.150.37:58784 - "GET / HTTP/1.1" 404 Not Found
+INFO:     118.212.123.131:50596 - "GET / HTTP/1.1" 404 Not Found
+INFO:     221.207.35.238:40220 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     85.142.100.136:55528 - "GET / HTTP/1.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     162.216.149.182:63094 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     123.58.209.112:46872 - "GET / HTTP/1.1" 404 Not Found
+INFO:     123.58.209.112:46876 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     123.58.209.112:46888 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     123.58.209.112:46892 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.82.78.254:45134 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.82.78.254:51504 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     34.76.0.248:41920 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     185.247.137.46:42023 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     147.185.133.198:63166 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     35.203.211.147:61326 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     91.231.89.85:40147 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.196.152.22:37095 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.123:48615 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     91.196.152.19:53143 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     91.196.152.90:58701 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     147.185.133.92:62700 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [3623260]
